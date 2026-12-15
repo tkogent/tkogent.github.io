@@ -1,0 +1,485 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/access-covers.html"
+        ],
+        "createdAt": "2026-12-15T21:08:12.241Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/alliant-power.html"
+        ],
+        "createdAt": "2026-12-15T21:08:12.358Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/altor.html"
+        ],
+        "createdAt": "2026-12-15T21:08:12.495Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/aries.html"
+        ],
+        "createdAt": "2026-12-15T21:08:12.649Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/auto-meter.html"
+        ],
+        "createdAt": "2026-12-15T21:08:12.759Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/baja-designs.html"
+        ],
+        "createdAt": "2026-12-15T21:08:12.864Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/banks-power.html"
+        ],
+        "createdAt": "2026-12-15T21:08:12.980Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/bilstein.html"
+        ],
+        "createdAt": "2026-12-15T21:08:13.086Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/black-widow.html"
+        ],
+        "createdAt": "2026-12-15T21:08:13.206Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/carven.html"
+        ],
+        "createdAt": "2026-12-15T21:08:13.330Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/corsa.html"
+        ],
+        "createdAt": "2026-12-15T21:08:13.456Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/curt.html"
+        ],
+        "createdAt": "2026-12-15T21:08:13.589Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/diode-dynamics.html"
+        ],
+        "createdAt": "2026-12-15T21:08:13.706Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/factor-55.html"
+        ],
+        "createdAt": "2026-12-15T21:08:13.829Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/flowmaster.html"
+        ],
+        "createdAt": "2026-12-15T21:08:13.952Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/form-lighting.html"
+        ],
+        "createdAt": "2026-12-15T21:08:14.070Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/fox.html"
+        ],
+        "createdAt": "2026-12-15T21:08:14.188Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/kc-hilites.html"
+        ],
+        "createdAt": "2026-12-15T21:08:14.299Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/kryptonite.html"
+        ],
+        "createdAt": "2026-12-15T21:08:14.431Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/kuat.html"
+        ],
+        "createdAt": "2026-12-15T21:08:14.576Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/luverne.html"
+        ],
+        "createdAt": "2026-12-15T21:08:14.715Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/mcgard.html"
+        ],
+        "createdAt": "2026-12-15T21:08:14.833Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/mcgaughys.html"
+        ],
+        "createdAt": "2026-12-15T21:08:14.948Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/putco.html"
+        ],
+        "createdAt": "2026-12-15T21:08:15.068Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/readylift.html"
+        ],
+        "createdAt": "2026-12-15T21:08:15.192Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/rigid-industries.html"
+        ],
+        "createdAt": "2026-12-15T21:08:15.316Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/shocker-hitch.html"
+        ],
+        "createdAt": "2026-12-15T21:08:15.431Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/superwinch.html"
+        ],
+        "createdAt": "2026-12-15T21:08:15.567Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/synergy-mfg.html"
+        ],
+        "createdAt": "2026-12-15T21:08:15.689Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/tiger-tool.html"
+        ],
+        "createdAt": "2026-12-15T21:08:15.802Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/trimax.html"
+        ],
+        "createdAt": "2026-12-15T21:08:15.923Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "b/uws.html"
+        ],
+        "createdAt": "2026-12-15T21:08:16.047Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/bed-covers.html"
+        ],
+        "createdAt": "2026-12-15T21:08:16.173Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/bumpers-and-grille-guards.html"
+        ],
+        "createdAt": "2026-12-15T21:08:16.291Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/cargo-carriers-and-racks.html"
+        ],
+        "createdAt": "2026-12-15T21:08:16.413Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/clutches-and-drivetrain.html"
+        ],
+        "createdAt": "2026-12-15T21:08:16.533Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/exhaust.html"
+        ],
+        "createdAt": "2026-12-15T21:08:16.661Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/gauges-and-monitors.html"
+        ],
+        "createdAt": "2026-12-15T21:08:16.776Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/hitches-and-gooseneck.html"
+        ],
+        "createdAt": "2026-12-15T21:08:16.891Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/intake-and-engine.html"
+        ],
+        "createdAt": "2026-12-15T21:08:17.005Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/leveling-and-shocks.html"
+        ],
+        "createdAt": "2026-12-15T21:08:17.133Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/lighting.html"
+        ],
+        "createdAt": "2026-12-15T21:08:17.256Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/locks-and-security.html"
+        ],
+        "createdAt": "2026-12-15T21:08:17.396Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/shop-tools.html"
+        ],
+        "createdAt": "2026-12-15T21:08:17.511Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/steering-and-suspension.html"
+        ],
+        "createdAt": "2026-12-15T21:08:17.630Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/steps-and-running-boards.html"
+        ],
+        "createdAt": "2026-12-15T21:08:17.779Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/toolboxes-and-bed-storage.html"
+        ],
+        "createdAt": "2026-12-15T21:08:17.899Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/towing-electrical.html"
+        ],
+        "createdAt": "2026-12-15T21:08:18.023Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/trailer-parts.html"
+        ],
+        "createdAt": "2026-12-15T21:08:18.166Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/transfer-tanks.html"
+        ],
+        "createdAt": "2026-12-15T21:08:18.291Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/truck-accessories.html"
+        ],
+        "createdAt": "2026-12-15T21:08:18.436Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/wheels-and-tires.html"
+        ],
+        "createdAt": "2026-12-15T21:08:18.561Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "c/winches-and-recovery.html"
+        ],
+        "createdAt": "2026-12-15T21:08:18.693Z",
+        "reason": "Claude verified in browser: h1 46.7px vs body 16px (2.9x); checker cannot resolve styles.css through <base href=../>"
+      }
+    ]
+  }
+}
